@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.13] - 2026-10-19
+
+- Recompiled for BTD6 v57
+
 ## [1.0.12] - 2026-06-03
 
 - Updated for BTD6 v55
@@ -53,7 +57,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Fixes for v42.1
 
-[unreleased]: https://github.com/doombubbles/StarshipEnterprise/compare/1.0.12...HEAD
+[unreleased]: https://github.com/doombubbles/StarshipEnterprise/compare/1.0.13...HEAD
+[1.0.13]: https://github.com/doombubbles/StarshipEnterprise/compare/1.0.12...1.0.13
 [1.0.12]: https://github.com/doombubbles/StarshipEnterprise/compare/1.0.11...1.0.12
 [1.0.11]: https://github.com/doombubbles/StarshipEnterprise/compare/1.0.10...1.0.11
 [1.0.10]: https://github.com/doombubbles/StarshipEnterprise/compare/1.0.9...1.0.10
